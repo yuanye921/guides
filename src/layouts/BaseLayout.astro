@@ -22,7 +22,7 @@ const buildMeta = JSON.parse(readFileSync("public/version.json", "utf8"));
     <meta name="app-built-at" content={buildMeta.builtAt} />
     <meta name="theme-color" content="#050811" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href={`${homePath}favicon.svg`} />
+    <link rel="icon" type="image/svg+xml" href={`${homePath}favicon.svg?v=20261210`} />
     <title>{title}</title>
     <script is:inline>
       (() => {
@@ -117,7 +117,7 @@ const buildMeta = JSON.parse(readFileSync("public/version.json", "utf8"));
     <header class="top-navbar">
       <div class="top-navbar-inner">
         <a class="nav-brand" href={homePath} aria-label="预言家教程库首页">
-          <img class="nav-brand-logo" src={`${homePath}favicon.svg`} alt="" width="28" height="28" />
+          <img class="nav-brand-logo" src={`${homePath}favicon.svg?v=20261210`} alt="" width="28" height="28" />
           <span class="nav-brand-title">预言家 <span class="nav-brand-accent">教程库</span></span>
           <span class="nav-brand-badge">API 使用指南</span>
         </a>
@@ -152,7 +152,7 @@ const buildMeta = JSON.parse(readFileSync("public/version.json", "utf8"));
 
       <footer class="site-footer">
         <div class="site-footer-brand">
-          <img src={`${homePath}favicon.svg`} alt="" width="22" height="22" />
+          <img src={`${homePath}favicon.svg?v=20261210`} alt="" width="22" height="22" />
           <span>预言家教程库 · 洞悉时间迷雾，连接无界魔力</span>
         </div>
         <div class="site-footer-links">
