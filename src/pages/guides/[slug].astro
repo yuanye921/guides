@@ -25,14 +25,25 @@ const homePath = basePath.endsWith("/") ? basePath : `${basePath}/`;
 <BaseLayout title={`${frontmatter.title} | 预言家教程库`} description={frontmatter.description}>
   <main class="guide-shell">
     <section class="guide-hero">
-      <a class="back-link" href={homePath}>返回教程列表</a>
-      <p class="eyebrow">{frontmatter.eyebrow ?? "Yuyanjia API Guide"}</p>
+      <div class="top-hairline hairline-violet" aria-hidden="true"></div>
+      <div class="guide-hero-top">
+        <a class="back-link" href={homePath}>
+          <span aria-hidden="true">←</span>
+          <span>返回教程列表</span>
+        </a>
+        <p class="eyebrow">
+          <svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor" aria-hidden="true">
+            <path d="M8 1l1.8 4.4L14.2 7l-4.4 1.8L8 13.2 6.2 8.8 1.8 7l4.4-1.6L8 1z" />
+          </svg>
+          <span>{frontmatter.eyebrow ?? "Yuyanjia API Guide"}</span>
+        </p>
+      </div>
       <h1>{frontmatter.title}</h1>
       <p>{frontmatter.description}</p>
     </section>
 
     <details class="mobile-toc">
-      <summary>目录</summary>
+      <summary>📖 章节目录</summary>
       <nav aria-label="移动端目录">
         {
           toc.map((heading) => (
@@ -46,7 +57,8 @@ const homePath = basePath.endsWith("/") ? basePath : `${basePath}/`;
 
     <div class="guide-layout">
       <aside class="desktop-toc">
-        <p>目录</p>
+        <div class="top-hairline hairline-amber" aria-hidden="true"></div>
+        <p>章节目录</p>
         <nav aria-label="教程目录">
           {
             toc.map((heading) => (
@@ -59,6 +71,7 @@ const homePath = basePath.endsWith("/") ? basePath : `${basePath}/`;
       </aside>
 
       <article class="guide-content" data-guide={slug}>
+        <div class="top-hairline hairline-blue" aria-hidden="true"></div>
         <Content />
       </article>
     </div>
@@ -96,7 +109,7 @@ const homePath = basePath.endsWith("/") ? basePath : `${basePath}/`;
         if (visible?.target?.id) setActive(visible.target.id);
       },
       {
-        rootMargin: "-20% 0px -70% 0px",
+        rootMargin: "-15% 0px -70% 0px",
         threshold: [0, 1]
       }
     );

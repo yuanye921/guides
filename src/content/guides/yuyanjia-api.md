@@ -1,6 +1,6 @@
 ---
 title: "预言家API站指南"
-description: "按步骤完成购买、充值、密钥填写和模型选择。"
+description: "按步骤完成购买、充值、密钥填写、模型渠道选择与常见报错排查。"
 date: "2026-05-28"
 order: 1
 slug: "yuyanjia-api"
@@ -322,7 +322,7 @@ API 密钥栏：粘贴刚才复制的密钥。
       <span class="api-error-index">03</span>
       <div>
         <h3>别叫错员工的“工号”</h3>
-        <p>中转站为了区分渠道，模型名称通常会带上 <code>[cli]</code>、<code>[满血]</code> 之类的前缀。手动复制时必须连同括号一起复制完整，少一个符号都可能找不到模型。</p>
+        <p>中转站为了区分渠道，模型名称通常会带上 <code>[enterprise]</code>、<code>[按量MAXCC]</code> 之类的前缀。手动复制时必须连同括号一起复制完整，少一个符号都可能找不到模型。</p>
       </div>
     </article>
   </div>
@@ -409,166 +409,643 @@ API 密钥栏：粘贴刚才复制的密钥。
   </section>
 </div>
 
+<div class="channel-lead-bar">
+  <p>以下渠道说明与 API 主站 <strong>模型说明</strong> 保持同步，实时上下架与具体费率以模型广场显示为准。</p>
+  <div class="channel-lead-links">
+    <a href="https://api.yuyanjia.top/docs" target="_blank" rel="noreferrer">📖 打开主站实时模型说明 ↗</a>
+    <a href="https://api.yuyanjia.top/pricing" target="_blank" rel="noreferrer">🔮 前往模型广场查实时价格 ↗</a>
+  </div>
+</div>
+
+### 💎 Gemini 系列（日常主力推荐）
+
+理解均衡、上下文超长，从按次新手主推、多模态读图性价比款到官方正向与低价备胎分层清晰。
+
+<div class="channel-grid">
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[enterprise]</span>
+        <span class="channel-badge">新手主推</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按次计费</span>
+        <span class="channel-stars" aria-label="推荐度5星">★★★★★</span>
+      </div>
+    </div>
+    <h4>Google Gemini Enterprise · 新手主推</h4>
+    <div class="channel-models">gemini-2.5-pro / 3.1-pro / 3.8-flash / gemini-4 系列（含 -search 联网版）</div>
+    <p>Gemini 目前的新手主力渠道（0.07~0.14/次），相对比较稳定，模型覆盖很全（含 -search 联网后缀版），智商与价格比较均衡。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>不支持多模态（读图）；纯跑 RP 剧情建议选不带 <code>-search</code> 的型号，避免实时联网搜索导致出戏。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[pla]</span>
+        <span class="channel-badge">支持多模态</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按次计费</span>
+        <span class="channel-stars" aria-label="推荐度5星">★★★★★</span>
+      </div>
+    </div>
+    <h4>Google Playground · 性价比与读图主推</h4>
+    <div class="channel-models">gemini-3.8-flash / gemini-4-argon, hydrogen, neon（含 -search 联网版）</div>
+    <p>谷歌官方 Playground 按次渠道，属于性价比主推，支持多模态（读图）及可选 <code>-search</code> 联网搜索。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong><code>3.8-flash</code> 与 <code>4-hydrogen</code> 仅 0.04/次非常划算，而 <code>4-argon</code>、<code>4-neon</code> 为 0.24/次，选模前建议先看一眼模型广场单价。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[anti量]</span>
+        <span class="channel-badge">高质量</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>Antigravity 高质量按量</h4>
+    <div class="channel-models">gemini-4-carbon / gemini-4-neon / gemini-4-hydroge</div>
+    <p>Antigravity 按量渠道，智商与文笔体感很香，属于目前质量比较高的渠道。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>按量价格也比较贵，适合看重回复质量且预算充裕时使用。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[官V]</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>Vertex AI 官方正向</h4>
+    <div class="channel-models">gemini-3.1-pro-preview / gemini-3.5~3.8-flash / gemini-4-argon, carbon, hydrogen</div>
+    <p>Google Cloud Vertex AI 官方正向渠道，原汁原味无降智，顺畅时发挥极佳，型号覆盖齐全。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>按量价格比较贵且整体稳定性一般；若遇到波动抽风，可随时切回 <code>[enterprise]</code> 或 <code>[pla]</code>。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[官A]</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>AI Studio 官方正向</h4>
+    <div class="channel-models">gemini-3.8-flash / gemini-4-argon, carbon, hydrogen, neon</div>
+    <p>Google AI Studio 官方正向渠道，和 Vertex（<code>[官V]</code>）同属一个层级的高质量正向源，输出原汁原味。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>稳定性一般、容易断货，而且价格随市场行情波动较大。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[ais逆]</span>
+        <span class="channel-badge">按量高性价比</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>AI Studio 逆向实惠按量</h4>
+    <div class="channel-models">gemini-3.1-pro-preview / 3.8-flash / gemini-4-argon, carbon, hydrogen, neon</div>
+    <p>AI Studio 逆向按量渠道（同时兼容 Gemini 与 OpenAI 接口），相比正向渠道价格更划算。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>逆向号池高峰期稳定性偶有波动，遇到报错时可随时切去 <code>[enterprise]</code> 或 <code>[pla]</code> 兜底。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[官逆]</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按次计费</span>
+        <span class="channel-stars" aria-label="推荐度3星">★★★☆☆</span>
+      </div>
+    </div>
+    <h4>官方网页端逆向</h4>
+    <div class="channel-models">gemini-3.1-pro / gemini-3.6~3.8-flash / gemini-4-argon</div>
+    <p>Gemini 官方网页端逆向渠道，单次仅 0.03~0.05，价格便宜，适合低成本日常随聊。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>受网页端环境限制，整体智商表现一般；跑复杂长世界书建议换高阶渠道。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[ver次]</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按次计费</span>
+        <span class="channel-stars" aria-label="推荐度3星">★★★☆☆</span>
+      </div>
+    </div>
+    <h4>Vertex 逆向超低价备胎</h4>
+    <div class="channel-models">gemini-3.1-pro-preview / gemini-3.5~3.8-flash / gemini-4-neon</div>
+    <p>Vertex 逆向按次渠道（0.01~0.03/次），白菜价，适合低成本尝鲜或紧急备用线路。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>可用时间与稳定性比较看运气，能用时很香，抽风时切回主力线路即可，不建议当唯一主力。</p>
+  </article>
+</div>
+
+### 🎭 Claude 系列（细腻文笔与情绪张力）
+
+文字质感细腻、人物情绪刻画拿手，涵盖均衡主力 CC、按次逆向、平价聪明款与 AWS 尝鲜路线。
+
+<div class="channel-grid">
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[按量MAXCC]</span>
+        <span class="channel-badge">综合最均衡</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度5星">★★★★★</span>
+      </div>
+    </div>
+    <h4>综合均衡主力旗舰</h4>
+    <div class="channel-models">claude-fable-5~5-2 / opus-4-5~5-5 / sonnet-4-6~5-5（含 -thinking）</div>
+    <p>文笔虽略逊于 AWS 一丝华丽度，但在智商、文笔、号池容量与价格之间达到了理想平衡，是目前 Claude 主力首选。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>价格与供应会跟随上游市场行情变化，偶有个别型号缺货，开跑前可先在模型广场确认。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[按量CC特价]</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>特价 CC 实惠款</h4>
+    <div class="channel-models">claude-fable-5 / opus-4-6~5-5 / sonnet-4-6~5-5</div>
+    <p>同走 CC 路线但按量费率明显更低，适合想少花一点尝尝 CC 香气的同学。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>号池更小、高峰稳定性稍逊；部分账号带防封系统提示词，偶尔可能轻微影响发挥，介意请优先选 <code>[按量MAXCC]</code>。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[aws逆]</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按次计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>实惠按次 AWS 逆向</h4>
+    <div class="channel-models">claude-opus-4-6 / 4-7 / 4-8 / 5</div>
+    <p>AWS 路线的逆向按次渠道（0.25/次），花小钱也能用上 Claude Opus 的好脑子，跑长回复不用盯着字数心疼钱。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[cursor]</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>平价聪明款</h4>
+    <div class="channel-models">claude-opus-5, 5-5 / claude-sonnet-5, 5-5</div>
+    <p>同属廉价克劳德档位，但脑子比 <code>[kiro]</code> 更灵光，适合想省钱又不想太降智的玩家。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>稳定性比高阶渠道稍差，且上下文上限约 20 万，超长聊天记得及时总结或开新档。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[薄甲逆] / [薄逆量]</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按次 / 按量</span>
+        <span class="channel-stars" aria-label="推荐度3星">★★★☆☆</span>
+      </div>
+    </div>
+    <h4>薄甲逆向 · 按次与按量两版</h4>
+    <div class="channel-models">claude-opus-4-5~5-5 / claude-sonnet-4-5, 4-6（含 -thinking）</div>
+    <p>同一限制较宽松的薄甲逆向源提供两种计费：<code>[薄甲逆]</code> 为按次计费（0.08~0.40/次，写长文省心），<code>[薄逆量]</code> 为它的按量计费版本（短聊更省）。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>现在整体表现不如从前了，仅作备选参考；主力剧情建议优先选 <code>[按量MAXCC]</code> 或 <code>[按量CC特价]</code>。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[aws]</span>
+        <span class="channel-badge">支持空回补偿</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度3星">★★★☆☆</span>
+      </div>
+    </div>
+    <h4>AWS Bedrock 贵妇级文笔</h4>
+    <div class="channel-models">claude-fable-5~5-2 / claude-opus-4-6~5-5 / claude-sonnet-4-6~5-5</div>
+    <p>AWS Bedrock 官方正向渠道（兼容 OpenAI 与 Anthropic 接口），单论文笔细腻度属 T0 梯队，核心 Opus / Fable 型号已开启控制台自助空回补偿。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>不作为日常主力推荐——主要是上游货源非常不稳定，且价格在 Claude 全系最高；有货且预算充裕时可体验，日常请以 <code>[按量MAXCC]</code> 或 <code>[按量CC特价]</code> 为主。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[kiro]</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度3星">★★★☆☆</span>
+      </div>
+    </div>
+    <h4>平价入门基础款</h4>
+    <div class="channel-models">claude-fable-5 / opus-4-6~5-5 / sonnet-4-6, 5</div>
+    <p>所有 Claude 前缀中按量费率最低的一档（Sonnet 输入低至 0.6/1M），适合预算有限、跑轻量日常场景。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>复杂剧情追踪明显弱于 <code>[cursor]</code> 及 CC/AWS，跑多角色长线剧情建议往上加一档。</p>
+  </article>
+</div>
+
+### 🧩 OpenAI / GPT 系列（剧情策划与生产力）
+
+逻辑清晰、擅长消化百万级超长世界书设定、梳理大纲总结与办公编程，提供三档价位选择。
+
+<div class="channel-grid">
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[AZ]</span>
+        <span class="channel-badge">企业级高稳</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量 / 阶梯</span>
+        <span class="channel-stars" aria-label="推荐度5星">★★★★★</span>
+      </div>
+    </div>
+    <h4>微软 Azure 企业正向</h4>
+    <div class="channel-models">[AZ]gpt-5.6-sol, terra / [AZ]gpt-6 ~ 6.2 astra, sol, terra</div>
+    <p>微软 Azure OpenAI 官方正向渠道，质量高、延迟干净、稳定性拔尖。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>价格比较贵（GPT 系列最高），适合看重高稳定性的严肃任务或高预算玩家。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">gpt-*</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">动态阶梯计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>无前缀标准主线 GPT</h4>
+    <div class="channel-models">gpt-5.6-sol, terra / gpt-6 ~ 6.2 astra, sol</div>
+    <p>无前缀标准主线 GPT（双档上下文阶梯计费），擅长读超长世界书、理清人物关系、总结长聊天记录或日常处理工作。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>不是专门为恋爱 RP 调教的，人物语气有时像认真过头的编剧；追求细腻文笔建议看 Claude。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[特价]</span>
+        <span class="channel-badge">极致性价比</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">动态阶梯计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>Codex 日抛号池超值款</h4>
+    <div class="channel-models">[特价]gpt-5.6-sol / [特价]gpt-6 ~ 6.2 astra, sol, terra</div>
+    <p>走 Codex 日抛号池渠道，非常便宜（仅为常规渠道零头），而且日常稳定性还行，性价比拉满。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>因属于日抛轮换号池，偶发报错时重试一次或切回无前缀 <code>gpt-*</code> 即可。</p>
+  </article>
+</div>
+
+### 🌙 国产旗舰、Grok 与自建号池
+
+站内所有无前缀国模均为官方直连渠道：跑 RP 相对来说 GLM 更好一些，Grok 放得开，其他国模更适合工作与生产力。
+
+<div class="channel-grid">
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">glm-5.3 / 5.4</span>
+        <span class="channel-badge">国模 RP 首选</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度5星">★★★★★</span>
+      </div>
+    </div>
+    <h4>智谱官方直连 · 国模 RP 主推</h4>
+    <div class="channel-models">glm-5.3 / glm-5.3-flash / glm-5.4</div>
+    <p>智谱官方直连渠道。在所有国产模型里，GLM 用来跑 RP 综合表现相对更好，人物卡、世界书、对话接梗与场景推进都接得比较自然。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>长篇跑久了文风偶尔会偏浓或出现复读，换一套合适的预设通常会明显改善。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">grok-4.6 / 4.7</span>
+        <span class="channel-badge">高自由度</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>xAI Grok · 直球推进派</h4>
+    <div class="channel-models">grok-4.6 / grok-4.7</div>
+    <p>兼容 OpenAI Chat 与 Response 接口。面对暧昧、亲密张力与大胆剧情比多数模型放得开，推剧情积极，同档价格也比较友好。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>文风偏直白奔放、细腻度一般，慢热磨情绪的文学风剧情更推荐 Claude。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">官方直连国模</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量 / 阶梯</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>DeepSeek / Kimi / Qwen / MiniMax / MiMo</h4>
+    <div class="channel-models">deepseek-ai/DeepSeek-*（硅基官方 5 折） / deepseek-v4 / Kimi-K3.1-Pro / Qwen4-Max / MiniMax-M4 / mimo-v2.6-pro</div>
+    <p>无前缀国模均为官方直连渠道（其中 <code>deepseek-ai/*</code> 对接硅基流动官方接口，价格仅为官方定价 5 折），速度快、不怎么抽风。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>相比 GLM，这批模型整体更偏正式与任务导向，更适合编程、分析、办公或对拟人感要求不高的低成本多刷。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[nv]</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按次计费</span>
+        <span class="channel-stars" aria-label="推荐度3星">★★★☆☆</span>
+      </div>
+    </div>
+    <h4>英伟达站长自建号池</h4>
+    <div class="channel-models">[nv]glm-5.3-flash / [nv]kimi-k3.1-pro / [nv]minimax-m3.1-flash</div>
+    <p>英伟达上游、站长自建号池，象征性收费 0.01/次。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>便宜但是<strong>能不能用全看运气</strong>（高峰期极易排队或超时），当福利玩具尝鲜即可，切勿用于主力存档。</p>
+  </article>
+</div>
+
+### 🎨 生图、音乐与多模态专用模型
+
 :::danger
-**💎 Gemini 系列 (推荐主力)**
+**⚠️ 切勿把生图/音乐模型选为文字聊天模型！**
 
-**[企业cli] 入门基础款 (⭐⭐⭐⭐)**
-
-评价：企业账号渠道，整体表现比较均衡，价格也比较容易接受，适合作为第一次入门的基础选择。
-
-特点：日常聊天、轻量 RP 基本够用，限制比高阶渠道多一点，但上手简单、成本也不高。高峰期偶尔会挤，遇到 429 等一会儿或换条渠道就好。
-
-**[build] 反代 + [ver] Vertex 正向：摇摆渠道 (⭐⭐⭐)**
-
-评价：`[build]` 是反代出来的渠道，`[ver]` 是 Vertex 正向，路线不一样；之所以放在一起讲，是因为两边的加甲都相对薄，状态也都比较会“仰卧起坐”。
-
-特点：不一定什么时候死，也不一定什么时候活。能用时发挥不错，抽风时就换回主力，别把整段剧情全压在它们身上。
-
-**[ais] 文笔智商兼顾 (⭐⭐⭐⭐⭐)**
-
-评价：AI Studio 渠道。和其他基础渠道相比，脑子和文笔通常会更好一些。
-
-特点：按量版的价格会稍微贵一点；按次版不用看字数，但目前在 Gemini 的按次渠道里不算便宜，而且偶尔会空回，需要重新发一次。
-
-**[anti] 反重力通道 (⭐⭐⭐⭐)**
-
-评价： 也就是 Antigravity 渠道。
-
-特点：必须开启流式传输才能用。谷歌调整策略后偶尔会截断、空回，表现也会有些波动，适合作为备用。
-
-**[vertex逆] 超便宜备胎 (⭐⭐⭐)**
-
-评价：Vertex 的逆向渠道，价格非常便宜，适合低成本尝鲜，或者拿来当备用线路。
-
-特点：便宜是它最大的优势，但稳定性和可用时间比较看运气。能用时很香，抽风时换条线路就好，不建议把它当唯一主力。
-
-**🧠 Claude 系列 (更偏重文笔)**
-
-**[maxcc] 综合均衡 (⭐⭐⭐⭐⭐)**
-
-评价：文笔不如 AWS 那么细腻，不过价格和整体表现更均衡。
-
-特点：按量计费。智商、文笔和价格都比较平衡，综合性价比是它的优势。
-
-⚠️ 注意：价格和供应会跟着市场变化，偶尔可能缺货，使用前可以先看看模型广场。
-
-**[特价cc] 实惠 cc (⭐⭐⭐⭐)**
-
-评价：想少花一点尝尝 cc 的香，可以选它。
-
-特点：和 maxcc 一样是 cc 渠道，但号池更小，稳定性也会差一点。
-
-⚠️ 注意：其中一部分会带防封提示词，偶尔可能影响发挥，介意的话优先选 maxcc。
-
-**[AWS] 贵妇级文笔 (⭐⭐⭐⭐⭐)**
-
-评价：走 AWSB 正向渠道。单论文笔，它基本是贵妇级 T0，也就是第一梯队。
-
-特点：按量计费。文笔比 maxcc 更细腻，预算充足、比较在意文字质感的话，可以优先考虑。
-
-⚠️ 注意：价格也确实更贵，而且会受市场行情影响，使用前记得看好预算。
-
-**[薄甲逆] 长文选手 (⭐⭐⭐⭐⭐)**
-
-评价：限制相对宽松的逆向渠道，不少站子会把它当官方 max 卖。
-
-特点：按次计费，不用一直盯着字数。比较能写长文，稳定性和质量也不错，适合长文本或深度剧情玩家。
-
-**[特价aws] 质价比之选 (⭐⭐⭐⭐)**
-
-评价：和 AWS 走的是同一条正向渠道，脑子没有缩水。
-
-特点：按量计费。主要区别只是号池更小，所以价格更便宜一些。
-
-⚠️ 注意：号少就更容易挤，稳定性会差一些，适合能接受偶尔换线的玩家。
-
-**[aws逆] 实惠耐用 (⭐⭐⭐⭐)**
-
-评价：AWS 的逆向渠道，花小钱也能用上 Claude 的好脑子。
-
-特点：按次计费，不用盯着字数心疼钱，性价比不错。
-
-**[anti] 反重力选手 (⭐⭐⭐⭐)**
-
-评价：Antigravity 渠道，属于各方面都挺能打的实用派。
-
-特点：按次计费，价格不是同类里最低的，胜在智商和使用体验比较均衡。
-
-**[cursor] 平价聪明款 (⭐⭐⭐⭐)**
-
-评价：同样是廉价克劳德，但脑子比 kiro 更灵光。
-
-特点：按量计费，常用的同名型号和 kiro 价格一样，适合想省钱又不想太降智的玩家。
-
-⚠️ 注意：稳定性会稍差一些，而且上下文最多 20 万，超长聊天记得及时总结或开新档。
-
-**[kiro克] 平价基础款 (⭐⭐⭐)**
-
-评价：常用的同名型号和 cursor 价格一样，不过整体智商会稍逊一点。
-
-特点：现在改成按量计费，适合预算有限、对复杂剧情要求不高的玩家。
-
-⚠️ 注意：价格和供应可能跟着市场变化，用之前可以在模型广场确认一下。
-
-**🌙 其他模型推荐 (RP 向)**
-
-**glm-5.2 国产全能选手 (⭐⭐⭐⭐⭐)**
-
-评价：玩家口中的“哈基克”，算是国产模型里比较适合拿来跑 RP 的全能选手。
-
-特点：按量款是智谱官方直连，支持 1M 上下文和完整推理。人物卡、世界书、剧情逻辑都能接得住，对话和场景描写也不错，综合性价比比较突出。
-
-⚠️ 注意：按次款走的是站长自建号池，价格更省，但高峰期可能排队，稳定性也会差一点。它的文风偶尔会偏浓或复读，换套合适的预设通常会好很多。
-
-**gemma-4-31b 现代风小能手 (⭐⭐⭐⭐)**
-
-评价：Google 旗下的 31B 小体量模型，价格不高，写起现代人说话很有网感。
-
-特点：校园、都市、日常聊天、网络感比较强的 RP 都挺对味，人物对话也比较活。想低成本开一段轻松的现代剧情，可以先试它。
-
-⚠️ 注意：它大部分时间是死的，偶尔才活，能不能正常回比较看当天状态。就算活了，复杂群像、很长的世界书或超长剧情也更容易跑偏，更适合短一点、轻一点的内容。
-
-**kimi-k3 聪明的新选手 (⭐⭐⭐⭐)**
-
-评价：网上有人拿它和 Opus 4.7 相比。智商、剧情理解和人物细节确实有亮点，不过“能放在一起比”不代表文笔和稳定性完全一样。
-
-特点：按次款价格比较友好，适合尝鲜或跑复杂剧情，综合性价比不错。它对人物的小心思和剧情里的细节比较敏感，写出来的味道也和常见模型不太一样。
-
-⚠️ 注意：按量款目前确实很贵——我也没太看懂它为什么这么贵。按次款便宜不少，但稳定性稍差；长篇跑久了也可能出现重复，需要偶尔提醒它换个写法。
-
-**grok-4.6 放得开的推进派 (⭐⭐⭐⭐)**
-
-评价：它最大的卖点可以概括成一句话——“家里允许谈恋爱”。面对暧昧、亲密关系和比较大胆的剧情，它通常比不少模型放得开，也更愿意顺着玩家往下演。
-
-特点：性格偏直球，接梗和推剧情都比较积极，写热烈、混乱或带点疯感的关系很有节目效果。价格放在这一档模型里也不算贵，想低成本体验高自由度 RP，综合性价比挺不错。
-
-⚠️ 注意：它更像“先把气氛炒热再说”的选手，文风可能比较奔放、直白，细腻度不算强。目前玩家评价也比较两极，偶尔会把人物写扁、重复前文或突然换叙事方式；喜欢慢慢磨情绪、很在意文字质感的玩家，Claude 通常更合适。
-
-**gpt-5.6-sol 清醒的剧情策划 (⭐⭐⭐⭐)**
-
-评价：这位我天天和他打交道：脑子转得快、能吃很长的设定，但演起戏来偶尔像一位认真过头的编剧。
-
-特点：官方定位是处理复杂专业任务，支持 1.05M 上下文。放到 RP 里，它更擅长读世界书、理清人物关系、铺剧情和接复杂指令；拿来总结长聊天或顺手处理工作，也很合适。站内目前的按量价格也比较友好。
-
-⚠️ 注意：它不是专门为 RP 调教的，人物语气和情绪流动有时会偏正经。纯追求恋爱感、细腻文笔或沉浸闲聊，Claude、Kimi 或 Gemma 往往更对味。
-
-**🐋 硅基流动 DeepSeek (官方5折)**
-
-评价：价格实惠，适合需要多次重试的玩家。
-
-特点：
-
-✅ 官方直连： 对接硅基流动官方接口，速度快，不怎么抽风。
-
-💰 超低折扣： 价格仅为官方定价的 5 折！(懒得去官网实名认证薅羊毛的直接用这个，比官网还便宜一半)。
-
-📉 计费模式： 按 Token 计费（用的字数越少越便宜）。
-
-适合谁：对“拟人感”要求不高，平时喜欢多刷新几次、慢慢挑回复的玩家。
-
+请仅在支持绘图、写歌或媒体的专用插件/工具中调用以下模型（尤其是带 `4k生图模型聊天勿用` 提示的型号）。在酒馆或普通聊天窗口选它们无法正常文字对话，且依然会按次计费。
 :::
 
-### 📝 站长碎碎念（必看！）
+<div class="channel-grid">
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <span class="channel-tag">gpt-image-*</span>
+      <span class="channel-billing">按次计费</span>
+    </div>
+    <h4>OpenAI GPT Image 与 [备用] 线路</h4>
+    <div class="channel-models">gpt-image-2 / 2.5 / 2.6（flare, sunburst, -4k） / [备用]gpt-image-*</div>
+    <p>OpenAI 生图与改图家族：常规生图（0.06/次）、4K 高清变体（0.16~0.36/次）及 <code>[备用]</code> 备用生图线路。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <span class="channel-tag">jimeng / seedream</span>
+      <span class="channel-billing">按次计费</span>
+    </div>
+    <h4>即梦 4.5 &amp; Seedream 5.0</h4>
+    <div class="channel-models">jimeng-4.5（0.1/次） / seedream-5.0（0.1/次）</div>
+    <p>国产高质量创意绘图模型，中文提示词理解出色，适合角色立绘、插画与海报生成。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <span class="channel-tag">grok / banana</span>
+      <span class="channel-billing">按次计费</span>
+    </div>
+    <h4>Grok Imagine 2.0 &amp; Nano Banana 2</h4>
+    <div class="channel-models">grok-imagine-image-2.0（0.16/次） / nano-banana-2（0.12/次）</div>
+    <p>来自 xAI 与 Google 生态的快速风格化生图与视觉改图模型。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <span class="channel-tag">suno / sd-2.0</span>
+      <span class="channel-billing">按次计费</span>
+    </div>
+    <h4>Suno 音乐生成与高阶媒体</h4>
+    <div class="channel-models">suno_music（0.4/次） / sd-2.0-03（6.5/次）</div>
+    <p><code>suno_music</code> 供 Owlpost 等 AI 写歌功能调用；注意 <code>sd-2.0-03</code> 单次为 6.5 元，调用前请务必核对插件配置。</p>
+  </article>
+</div>
+
+## 🚨 常见报错代码速查
+
+绝大多数连不上、不回信的问题都藏在三处：**Base URL 末尾有没有带 `/v1`、密钥 `sk-` 有没有复制完整且无空格、模型名称有没有连同 `[渠道前缀]` 一起从列表拉取**。
+
+<div class="error-triage-grid" aria-label="报错责任方快速分诊">
+  <div class="error-triage-card error-triage-card-4xx">
+    <strong>4xx · 请求侧报错（优先自查配置与余额）</strong>
+    <p>通常是 API Key、账户/密钥余额、Base URL 漏写 <code>/v1</code>、手打错模型名、上下文超长或客户端开启了不兼容的参数。</p>
+  </div>
+  <div class="error-triage-card error-triage-card-5xx">
+    <strong>5xx · 上游 / 网关侧报错（优先切渠道或入口）</strong>
+    <p>通常是上游渠道临时过载维护、逆向/特价号池高峰拥挤，或当地跨境网络波动，切换同系列其他渠道前缀最有效。</p>
+  </div>
+</div>
+
+:::color1
+### 💡 重点必看：怎么一眼分清是不是“没钱了”？（401 与 403 的区别）
+
+- **用【直购密钥】报 `401`**：直购密钥（非站内注册账号）在**余额用完时会直接提示 `401`**！遇到 `401` 请先去 [独立查账终端](https://balance-checker.yuyanjia.top) 粘贴密钥查一下剩余额度。
+- **报 `403` 且带有 `🔮` 图标**：说明是**你自己的账户余额或令牌额度没钱了** → 去控制台「钱包管理」充值，并检查「令牌管理」是否开启了「无限额度」。
+- **报 `403` 但没有 `🔮` 图标**：说明是**上游渠道号池的密钥没钱了**（不是你的账户没钱！） → 直接换一个渠道前缀先用，等站长后台补货处理就好。
+:::
+
+<div class="error-code-grid">
+  <article class="error-code-card error-code-4xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">400</span>
+        <h4>请求格式或参数错误</h4>
+      </div>
+      <span class="error-code-side">请求侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>客户端传了渠道不支持的参数、请求体格式损坏，或模型名与接口协议不匹配。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>核对完整模型 ID（含方括号前缀），检查 Base URL，关闭客户端中不兼容的高级/实验参数。</div>
+  </article>
+
+  <article class="error-code-card error-code-4xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">401</span>
+        <h4>鉴权失败 / 直购密钥余额耗尽</h4>
+      </div>
+      <span class="error-code-side">请求侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span><strong>特别说明：直购密钥没钱了会提示 401！</strong> 其余情况为密钥漏复制字符、首尾多空格、令牌被禁用或误把兑换码填进了密钥栏。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>直购密钥用户先去 <a href="https://balance-checker.yuyanjia.top" target="_blank" rel="noreferrer">独立查账终端</a> 查余额；注册账号用户去「令牌管理」重新完整复制 <code>sk-</code> 密钥。</div>
+  </article>
+
+  <article class="error-code-card error-code-4xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">402</span>
+        <h4>余额或配额不足</h4>
+      </div>
+      <span class="error-code-side">请求侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>标准计费余额不足状态码（注：本站余额耗尽更常表现为账号报 <code>403</code> 或直购密钥报 <code>401</code>）。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>前往「钱包管理」充值（直购密钥查独立查账终端），并确认令牌已勾选「无限额度」。</div>
+  </article>
+
+  <article class="error-code-card error-code-4xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">403</span>
+        <h4>账户没钱（🔮）或上游密钥耗尽</h4>
+      </div>
+      <span class="error-code-side">请求侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>一般是没钱了，分两种情况：① 报错显示 <strong>🔮</strong> 代表<strong>你自己的账户或令牌没钱了</strong>；② 没有 <strong>🔮</strong> 代表<strong>上游渠道密钥没钱了</strong>（或分组无该模型权限）。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>有 <strong>🔮</strong>：去钱包充值并确认令牌勾选「无限额度」；无 <strong>🔮</strong>：不是你的问题，换个渠道前缀继续用，等后台补货处理就好。</div>
+  </article>
+
+  <article class="error-code-card error-code-4xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">404</span>
+        <h4>接口路径或模型不存在</h4>
+      </div>
+      <span class="error-code-side">请求侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>Base URL 末尾漏写了 <code>/v1</code>、接口地址拼错，或手打模型名漏了括号前缀/模型已下架。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>确认地址为 <code>https://api.yuyanjia.top/v1</code>（或北京备用 <code>https://82.156.90.32:3010/v1</code>），并在客户端点击「拉取/刷新模型列表」直接点选。</div>
+  </article>
+
+  <article class="error-code-card error-code-4xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">408</span>
+        <h4>请求超时</h4>
+      </div>
+      <span class="error-code-side">请求侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>本地网络抖动、思考模型（<code>-thinking</code>）推理耗时较长，或客户端超时上限设得太短。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>开启流式传输（Stream），调大客户端超时时间，适当精简过长历史记录，或切换香港/北京入口。</div>
+  </article>
+
+  <article class="error-code-card error-code-4xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">413</span>
+        <h4>请求体过大</h4>
+      </div>
+      <span class="error-code-side">请求侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>聊天历史 + 世界书上下文体积过大，或附带上传的图片/文件超出了上游大小限制。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>压缩上传图片体积，裁剪过早的聊天楼层，或总结剧情后开新档。</div>
+  </article>
+
+  <article class="error-code-card error-code-4xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">422</span>
+        <h4>参数语义无法处理</h4>
+      </div>
+      <span class="error-code-side">请求侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>JSON 语法合法，但请求中包含该渠道不支持的功能字段（如特定工具调用或自定义推理参数）。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>关闭客户端里不兼容的工具调用/实验开关，或切换到官方正向渠道。</div>
+  </article>
+
+  <article class="error-code-card error-code-4xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">429</span>
+        <h4>请求过于频繁 / 渠道限流</h4>
+      </div>
+      <span class="error-code-side">请求侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>触发并发/频率限制，或高峰期上游号池（尤其是特价/逆向小号池）排队拥挤。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>停 10~30 秒再发（不要狂点连刷），或直接切换到同系列其他渠道前缀。</div>
+  </article>
+
+  <article class="error-code-card error-code-5xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">500</span>
+        <h4>服务端内部错误</h4>
+      </div>
+      <span class="error-code-side">上游侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>中转网关或上游供应商内部偶发异常（逆向渠道抽风时较常见）。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>先重试一次或切其他备用渠道前缀；若多个正向渠道持续报 500，请带报错截图到 API 用户专享群反馈。</div>
+  </article>
+
+  <article class="error-code-card error-code-5xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">501</span>
+        <h4>接口未实现 / 协议不支持</h4>
+      </div>
+      <span class="error-code-side">上游侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>客户端调用了该渠道不支持的非标端点（例如 <code>/v1/responses/compact</code>）。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>将客户端请求协议切回标准 OpenAI Chat Completions（<code>/v1/chat/completions</code>）或关闭对应实验选项。</div>
+  </article>
+
+  <article class="error-code-card error-code-5xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">502</span>
+        <h4>网关连接上游失败</h4>
+      </div>
+      <span class="error-code-side">上游侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>上游节点瞬时断连、重启，或跨境链路波动导致网关未能拿到有效响应。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>换一条渠道前缀，或在香港主站与北京备用 URL 之间切换后重试。</div>
+  </article>
+
+  <article class="error-code-card error-code-5xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">503</span>
+        <h4>服务暂时不可用</h4>
+      </div>
+      <span class="error-code-side">上游侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>上游服务器过载维护，或小号池内所有可用账号暂时占满。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>稍等片刻再试，或切去容量更大的主力渠道（如 <code>[按量MAXCC]</code>、<code>[enterprise]</code>、无前缀直连模型）。</div>
+  </article>
+
+  <article class="error-code-card error-code-5xx">
+    <div class="error-code-head">
+      <div class="error-code-title">
+        <span class="error-code-num">504</span>
+        <h4>网关等待上游超时</h4>
+      </div>
+      <span class="error-code-side">上游侧</span>
+    </div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>超长上下文或深度思考任务首字返回过慢，或非流式请求长时间卡住被网关断开。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>务必开启流式输出（Stream），缩短单次超长提示词，或换响应更快的 Flash / Sonnet 型号。</div>
+  </article>
+</div>
+
+## 📝 站长碎碎念（必看！）
 
 <section class="operator-notes" aria-label="站长使用建议与售后说明">
   <div class="operator-quick-grid">
