@@ -435,7 +435,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>Google Gemini Enterprise · 新手主推</h4>
     <div class="channel-models">gemini-2.5-pro / 3.1-pro / 3.8-flash / gemini-4 系列（含 -search 联网版）</div>
-    <p>Gemini 目前的新手主力渠道（0.07~0.14/次），相对比较稳定，模型覆盖很全（含 -search 联网后缀版），智商与价格比较均衡。</p>
+    <p>Gemini 目前的新手主力渠道，相对比较稳定，模型覆盖很全（含 -search 联网后缀版），智商与价格比较均衡。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>不支持多模态（读图）；纯跑 RP 剧情建议选不带 <code>-search</code> 的型号，避免实时联网搜索导致出戏。</p>
   </article>
 
@@ -451,9 +451,9 @@ API 密钥栏：粘贴刚才复制的密钥。
       </div>
     </div>
     <h4>Google Playground · 性价比与读图主推</h4>
-    <div class="channel-models">gemini-3.8-flash / gemini-4-argon, hydrogen, neon（含 -search 联网版）</div>
+    <div class="channel-models">gemini-3.8-flash / gemini-4-argon, carbon, hydrogen, neon（含 -search 联网版）</div>
     <p>谷歌官方 Playground 按次渠道，属于性价比主推，支持多模态（读图）及可选 <code>-search</code> 联网搜索。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong><code>3.8-flash</code> 与 <code>4-hydrogen</code> 仅 0.04/次非常划算，而 <code>4-argon</code>、<code>4-neon</code> 为 0.24/次，选模前建议先看一眼模型广场单价。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>同在 <code>[pla]</code> 渠道下，不同型号的单次定价有高低档位之分（<code>3.8-flash</code> 与 <code>4-hydrogen</code> 最实惠，<code>4-argon</code>、<code>4-neon</code>、<code>4-carbon</code> 等高阶型号单次价格相对更高）；价格可能随行情动态调整，选用前建议在模型广场看一眼实时单价。</p>
   </article>
 
   <article class="channel-card">
@@ -534,7 +534,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>官方网页端逆向</h4>
     <div class="channel-models">gemini-3.1-pro / gemini-3.6~3.8-flash / gemini-4-argon</div>
-    <p>Gemini 官方网页端逆向渠道，单次仅 0.03~0.05，价格便宜，适合低成本日常随聊。</p>
+    <p>Gemini 官方网页端逆向渠道，单次价格便宜，适合低成本日常随聊。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>受网页端环境限制，整体智商表现一般；跑复杂长世界书建议换高阶渠道。</p>
   </article>
 
@@ -550,7 +550,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>Vertex 逆向超低价备胎</h4>
     <div class="channel-models">gemini-3.1-pro-preview / gemini-3.5~3.8-flash / gemini-4-neon</div>
-    <p>Vertex 逆向按次渠道（0.01~0.03/次），白菜价，适合低成本尝鲜或紧急备用线路。</p>
+    <p>Vertex 逆向按次渠道，白菜价，适合低成本尝鲜或紧急备用线路。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>可用时间与稳定性比较看运气，能用时很香，抽风时切回主力线路即可，不建议当唯一主力。</p>
   </article>
 </div>
@@ -605,7 +605,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>实惠按次 AWS 逆向</h4>
     <div class="channel-models">claude-opus-4-6 / 4-7 / 4-8 / 5</div>
-    <p>AWS 路线的逆向按次渠道（0.25/次），花小钱也能用上 Claude Opus 的好脑子，跑长回复不用盯着字数心疼钱。</p>
+    <p>AWS 路线的逆向按次渠道，单次价格实惠，花小钱也能用上 Claude Opus 的好脑子，跑长回复不用盯着字数心疼钱。</p>
   </article>
 
   <article class="channel-card">
@@ -636,7 +636,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>薄甲逆向 · 按次与按量两版</h4>
     <div class="channel-models">claude-opus-4-5~5-5 / claude-sonnet-4-5, 4-6（含 -thinking）</div>
-    <p>同一限制较宽松的薄甲逆向源提供两种计费：<code>[薄甲逆]</code> 为按次计费（0.08~0.40/次，写长文省心），<code>[薄逆量]</code> 为它的按量计费版本（短聊更省）。</p>
+    <p>同一限制较宽松的薄甲逆向源提供两种计费：<code>[薄甲逆]</code> 为按次计费（写长文更省心），<code>[薄逆量]</code> 为它的按量计费版本（短聊更划算）。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>现在整体表现不如从前了，仅作备选参考；主力剧情建议优先选 <code>[按量MAXCC]</code> 或 <code>[按量CC特价]</code>。</p>
   </article>
 
@@ -669,7 +669,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>平价入门基础款</h4>
     <div class="channel-models">claude-fable-5 / opus-4-6~5-5 / sonnet-4-6, 5</div>
-    <p>所有 Claude 前缀中按量费率最低的一档（Sonnet 输入低至 0.6/1M），适合预算有限、跑轻量日常场景。</p>
+    <p>所有 Claude 前缀中按量费率最低的一档，适合预算有限、跑轻量日常场景。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>复杂剧情追踪明显弱于 <code>[cursor]</code> 及 CC/AWS，跑多角色长线剧情建议往上加一档。</p>
   </article>
 </div>
@@ -797,7 +797,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>英伟达站长自建号池</h4>
     <div class="channel-models">[nv]glm-5.3-flash / [nv]kimi-k3.1-pro / [nv]minimax-m3.1-flash</div>
-    <p>英伟达上游、站长自建号池，象征性收费 0.01/次。</p>
+    <p>英伟达上游、站长自建号池，仅按象征性超低单次价格计费。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>便宜但是<strong>能不能用全看运气</strong>（高峰期极易排队或超时），当福利玩具尝鲜即可，切勿用于主力存档。</p>
   </article>
 </div>
@@ -818,7 +818,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>OpenAI GPT Image 与 [备用] 线路</h4>
     <div class="channel-models">gpt-image-2 / 2.5 / 2.6（flare, sunburst, -4k） / [备用]gpt-image-*</div>
-    <p>OpenAI 生图与改图家族：常规生图（0.06/次）、4K 高清变体（0.16~0.36/次）及 <code>[备用]</code> 备用生图线路。</p>
+    <p>OpenAI 生图与改图家族，涵盖常规型号、4K 高清变体及 <code>[备用]</code> 备用生图线路（具体单次价格以模型广场实时显示为准）。</p>
   </article>
 
   <article class="channel-card">
@@ -827,7 +827,7 @@ API 密钥栏：粘贴刚才复制的密钥。
       <span class="channel-billing">按次计费</span>
     </div>
     <h4>即梦 4.5 &amp; Seedream 5.0</h4>
-    <div class="channel-models">jimeng-4.5（0.1/次） / seedream-5.0（0.1/次）</div>
+    <div class="channel-models">jimeng-4.5 / seedream-5.0</div>
     <p>国产高质量创意绘图模型，中文提示词理解出色，适合角色立绘、插画与海报生成。</p>
   </article>
 
@@ -837,7 +837,7 @@ API 密钥栏：粘贴刚才复制的密钥。
       <span class="channel-billing">按次计费</span>
     </div>
     <h4>Grok Imagine 2.0 &amp; Nano Banana 2</h4>
-    <div class="channel-models">grok-imagine-image-2.0（0.16/次） / nano-banana-2（0.12/次）</div>
+    <div class="channel-models">grok-imagine-image-2.0 / nano-banana-2</div>
     <p>来自 xAI 与 Google 生态的快速风格化生图与视觉改图模型。</p>
   </article>
 
@@ -847,8 +847,8 @@ API 密钥栏：粘贴刚才复制的密钥。
       <span class="channel-billing">按次计费</span>
     </div>
     <h4>Suno 音乐生成与高阶媒体</h4>
-    <div class="channel-models">suno_music（0.4/次） / sd-2.0-03（6.5/次）</div>
-    <p><code>suno_music</code> 供 Owlpost 等 AI 写歌功能调用；注意 <code>sd-2.0-03</code> 单次为 6.5 元，调用前请务必核对插件配置。</p>
+    <div class="channel-models">suno_music / sd-2.0-03</div>
+    <p><code>suno_music</code> 供 Owlpost 等 AI 写歌功能调用；注意 <code>sd-2.0-03</code> 等高阶媒体模型单次定价明显更高，调用前请先查看模型广场实时单价并核对插件配置。</p>
   </article>
 </div>
 
