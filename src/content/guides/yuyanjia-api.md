@@ -730,6 +730,29 @@ API 密钥栏：粘贴刚才复制的密钥。
   </article>
 </div>
 
+### 🌐 OpenRouter 官方聚合（高稳应急备胎与 Gemma 强推）
+
+官方正价充值直通上游，兼顾 AWS / Vertex 挂掉时的高质量备胎应急与高网感日常闲聊精选。
+
+<div class="channel-grid">
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
+        <span class="channel-tag">[or]</span>
+        <span class="channel-badge">稳定性强 · 墙裂推 Gemma</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>OpenRouter 官方正价充值 · 救急备胎与 Gemma 强推</h4>
+    <div class="channel-models">[or]gemma-4-31b / [or]claude-opus-4-6 / [or]gemini-4-argon</div>
+    <p>官方正价充值渠道，稳定性强！非常适合追求高质量的宝宝在 AWS 和 Vertex 挂掉的时候当备胎应急。目前只接了几个 RP 热门模型，墙裂推荐 <code>[or]gemma-4-31b</code>——网感很强，非常适合日常闲聊！</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>官方正价充值所以价格很贵（而且利润非常低 TAT），建议优先在主力渠道挂掉时当备胎应急；目前只接了几个热门款，有其他需求的模型可以给我说，我再来接！</p>
+  </article>
+</div>
+
 ### 🌙 国产旗舰、Grok 与自建号池
 
 站内所有无前缀国模均为官方直连渠道：跑 RP 相对来说 GLM 更好一些，Grok 放得开，其他国模更适合工作与生产力。

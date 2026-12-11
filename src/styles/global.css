@@ -1867,6 +1867,10 @@ a.stat-card:hover {
   margin: 16px 0 26px;
 }
 
+.channel-grid > .channel-card:only-child {
+  grid-column: 1 / -1;
+}
+
 .channel-card {
   display: flex;
   flex-direction: column;
