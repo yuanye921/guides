@@ -548,10 +548,10 @@ API 密钥栏：粘贴刚才复制的密钥。
         <span class="channel-stars" aria-label="推荐度3星">★★★☆☆</span>
       </div>
     </div>
-    <h4>Vertex 逆向超低价备胎</h4>
+    <h4>Vertex 快速模式 · 超低价备胎</h4>
     <div class="channel-models">gemini-3.1-pro-preview / gemini-3.5~3.8-flash / gemini-4-neon</div>
-    <p>Vertex 逆向按次渠道，白菜价，适合低成本尝鲜或紧急备用线路。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>可用时间与稳定性比较看运气，能用时很香，抽风时切回主力线路即可，不建议当唯一主力。</p>
+    <p>走谷歌 Vertex 快速模式（Express）接口的按次渠道，白菜价，底层调原生 API 接口所以能调通时不降智，适合低成本尝鲜。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>这个渠道非常不稳定，能不能用全看运气！能用的时候很香，报错时直接切回主力线路即可，千万别当唯一主力。</p>
   </article>
 </div>
 
