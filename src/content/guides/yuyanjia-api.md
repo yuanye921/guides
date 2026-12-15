@@ -747,7 +747,7 @@ API 密钥栏：粘贴刚才复制的密钥。
       </div>
     </div>
     <h4>OpenRouter 官方正价充值 · 救急备胎与 Gemma 强推</h4>
-    <div class="channel-models">[or]gemma-4-31b / [or]claude-opus-4-6 / [or]gemini-4-argon</div>
+    <div class="channel-models">[or]gemma-4-31b / [or]glm-5.2 / [or]claude-opus-4-6 / [or]gemini-4-argon</div>
     <p>官方正价充值渠道，稳定性强！非常适合追求高质量的宝宝在 AWS 和 Vertex 挂掉的时候当备胎应急。目前只接了几个 RP 热门模型，墙裂推荐 <code>[or]gemma-4-31b</code>——网感很强，非常适合日常闲聊！</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>官方正价充值所以价格很贵（而且利润非常低 TAT），建议优先在主力渠道挂掉时当备胎应急；目前只接了几个热门款，有其他需求的模型可以给我说，我再来接！</p>
   </article>
@@ -761,18 +761,18 @@ API 密钥栏：粘贴刚才复制的密钥。
   <article class="channel-card">
     <div class="channel-card-top">
       <div class="channel-tag-group">
-        <span class="channel-tag">glm-5.3 / 5.4</span>
-        <span class="channel-badge">国模 RP 首选</span>
+        <span class="channel-tag">glm-* / [or]glm</span>
+        <span class="channel-badge">国模 RP 头牌 · 5.2 归来</span>
       </div>
       <div class="channel-meta">
         <span class="channel-billing">按量计费</span>
         <span class="channel-stars" aria-label="推荐度5星">★★★★★</span>
       </div>
     </div>
-    <h4>智谱官方直连 · 国模 RP 主推</h4>
-    <div class="channel-models">glm-5.3 / glm-5.3-flash / glm-5.4</div>
-    <p>智谱官方直连渠道。在所有国产模型里，GLM 用来跑 RP 综合表现相对更好，人物卡、世界书、对话接梗与场景推进都接得比较自然。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>长篇跑久了文风偶尔会偏浓或出现复读，换一套合适的预设通常会明显改善。</p>
+    <h4>智谱 GLM（“哈基克”）· 官方直连与海外无审查经典款</h4>
+    <div class="channel-models">glm-5.3, 5.3-flash, 5.4 / [or]glm-5.2 / [or特价]glm-5.2, 4.7, 4.6</div>
+    <p>玩家口中的“哈基克”，所有国模里跑 RP 综合表现最好！无前缀 <code>glm-5.3 / 5.4</code> 走智谱官方直连；另通过海外运营商节点带回了 RP 甜点神作 <code>5.2</code> 以及经典老款 <code>4.6 / 4.7</code>（<code>[or]</code> 与 <code>[or特价]</code>），走的都是国外运营商节点，没有安全审查！</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>正价 <code>[or]glm-5.2</code> 是 <strong>FP8</strong> 高精度，适合正经跑剧情；<code>[or特价]</code> 系列是 <strong>FP4</strong> 量化（也就是俗称的“降智”），价格便宜，适合日常闲聊，<strong>不建议跑长文本</strong>。官方直连款若长篇跑久偏浓或复读，换套预设即可明显改善。</p>
   </article>
 
   <article class="channel-card">
