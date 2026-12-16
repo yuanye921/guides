@@ -459,18 +459,18 @@ API 密钥栏：粘贴刚才复制的密钥。
   <article class="channel-card">
     <div class="channel-card-top">
       <div class="channel-tag-group">
-        <span class="channel-tag">[anti量]</span>
-        <span class="channel-badge">高质量</span>
+        <span class="channel-tag">[anti量] / [anti特价]</span>
+        <span class="channel-badge">高缓正价 / 无缓特价</span>
       </div>
       <div class="channel-meta">
         <span class="channel-billing">按量计费</span>
         <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
       </div>
     </div>
-    <h4>Antigravity 高质量按量</h4>
-    <div class="channel-models">gemini-4-carbon / gemini-4-neon / gemini-4-hydroge</div>
-    <p>Antigravity 按量渠道，智商与文笔体感很香，属于目前质量比较高的渠道。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>按量价格也比较贵，适合看重回复质量且预算充裕时使用。</p>
+    <h4>Antigravity 高质量按量 · 高缓正价与无缓特价</h4>
+    <div class="channel-models">gemini-4-carbon / gemini-4-neon / gemini-4-hydrogen</div>
+    <p>Antigravity 高质量按量路线，智商与文笔体感很香，现提供两档选择：<code>[anti量]</code> 基础单价偏高，但自带高命中缓存折扣；<code>[anti特价]</code> 基础单价更低，但上游实际无缓存（广场卡片显示的缓存价不会触发，全程按输入计费）。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>大致以 <strong>20K~25K 上下文</strong>为选型参考分界——短上下文闲聊/新开档通常 <code>[anti特价]</code> 更省，中长上下文连续对话往往 <code>[anti量]</code> 靠缓存更划算。但这仅作粗略参考，不同前端拼接方式、单次回复与思考内容长度、聊天间隔时长（缓存过期重置）都会影响命中率，<strong>最终花费请以实际调用情况为准</strong>。</p>
   </article>
 
   <article class="channel-card">
