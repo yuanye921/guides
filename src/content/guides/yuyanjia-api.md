@@ -409,6 +409,40 @@ API 密钥栏：粘贴刚才复制的密钥。
   </section>
 </div>
 
+### ⚖️ 选渠小科普：API 的价格其实没什么门道，一分价钱一分货
+
+经常有同学好奇，为什么看似同款的模型和渠道，价格能差出好几倍？其实背后主要就差在这三件事上：
+
+<div class="pool-primer" aria-label="行业选渠与号池成本科普">
+  <div class="pool-primer-grid">
+    <article class="pool-primer-card pool-primer-card-blue">
+      <div class="pool-primer-top">
+        <span class="pool-primer-icon" aria-hidden="true">🛡️</span>
+        <span class="pool-primer-index">01</span>
+      </div>
+      <h4>同一种渠道，号池档位与纯净度不同</h4>
+      <p>哪怕渠道名字一样，背后的账号成本也差很多：免费试用池与正价付费池、个人订阅与企业订阅（比如 Kiro 的个人版与企业版）、不同会员档位（比如 GPT 的 Plus、Pro 与 UltraFast 等高配池），拿货价本就不在一个层级。此外还有账号纯净度的区别——一些廉价黑号池甚至会被官方暗中降权、静默路由到低级模型，看着名字没变，实际体感却天差地别。</p>
+    </article>
+    <article class="pool-primer-card pool-primer-card-violet">
+      <div class="pool-primer-top">
+        <span class="pool-primer-icon" aria-hidden="true">🎛️</span>
+        <span class="pool-primer-index">02</span>
+      </div>
+      <h4>同一个模型，部署的算力与精度不同</h4>
+      <p>顶着一模一样的模型名，底层跑的可能是满血原版，也可能是为了省显卡成本而压缩过的降精度版——这在支持代理商自部署的国产模型上比较常见。压缩版单价便宜，日常短聊或许不明显，但一跑复杂设定或长篇剧情，逻辑连贯度与文笔细腻度就容易打折扣。</p>
+    </article>
+    <article class="pool-primer-card pool-primer-card-gold">
+      <div class="pool-primer-top">
+        <span class="pool-primer-icon" aria-hidden="true">🏷️</span>
+        <span class="pool-primer-index">03</span>
+      </div>
+      <h4>名字看着像，底层未必是一回事</h4>
+      <p>就像 <strong>Giorgio Armani</strong> 和 <strong>Emporio Armani</strong> 确实都是阿玛尼，也不能说卖假货，但定位和价格却天差地别。API 圈也常见类似的文字游戏——比如把免绑卡的快速体验接口简写标成官方云正向，或把同生态的廉价工具逆向统称标为高价主线渠道。名字看着都沾边，底层成本和质量其实根本不是一回事。</p>
+    </article>
+  </div>
+  <p class="pool-primer-note">总的来说，API 的价格其实没什么神秘门道，就是朴素的<strong>“一分价钱一分货”</strong>。本站从高配直连到平价尝鲜号池均有接入，丰俭由人，只坚持如实标注源头，让大家每一分钱都花得明明白白。</p>
+</div>
+
 <div class="channel-lead-bar">
   <p>以下渠道说明与 API 主站 <strong>模型说明</strong> 保持同步，实时上下架与具体费率以模型广场显示为准。</p>
   <div class="channel-lead-links">
@@ -627,6 +661,23 @@ API 密钥栏：粘贴刚才复制的密钥。
   <article class="channel-card">
     <div class="channel-card-top">
       <div class="channel-tag-group">
+        <span class="channel-tag">[官A] / [企业直连]</span>
+        <span class="channel-badge">高质备胎</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按量计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>Anthropic 本家官转 &amp; 企业级云直连 · 顶配高质备胎</h4>
+    <div class="channel-models">claude-fable-5-2 / claude-opus-4-6, 5, 5-5 / claude-sonnet-5-5</div>
+    <p><code>[官A]</code> 走 Anthropic 本家官方第一方 API 正向转发，<code>[企业直连]</code> 走企业级 AWS Bedrock 官方云直连——两条均兼容 Anthropic / OpenAI 双接口、支持原生 1M 上下文与缓存折扣，零附加系统提示词，血统纯正，推荐和 <code>[or]</code> 一样作为追求高品质的高阶备胎渠道。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>目前是站内 Claude 全系价格最高的两条渠道，且受上游风控与配额限制，不确定什么时候会随时拉闸断供；切勿当成唯一日常主力依赖，日常长跑建议以 <code>[按量MAXCC]</code> 为主。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
         <span class="channel-tag">[薄甲逆] / [薄逆量]</span>
       </div>
       <div class="channel-meta">
@@ -654,7 +705,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     <h4>AWS Bedrock 贵妇级文笔</h4>
     <div class="channel-models">claude-fable-5~5-2 / claude-opus-4-6~5-5 / claude-sonnet-4-6~5-5</div>
     <p>AWS Bedrock 官方正向渠道（兼容 OpenAI 与 Anthropic 接口），单论文笔细腻度属 T0 梯队，核心 Opus / Fable 型号已开启控制台自助空回补偿。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>不作为日常主力推荐——主要是上游货源非常不稳定，且价格在 Claude 全系最高；有货且预算充裕时可体验，日常请以 <code>[按量MAXCC]</code> 或 <code>[按量CC特价]</code> 为主。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>不作为日常主力推荐——主要是上游货源非常不稳定，且价格同样偏高；有货且预算充裕时可体验，日常请以 <code>[按量MAXCC]</code> 或 <code>[按量CC特价]</code> 为主。</p>
   </article>
 
   <article class="channel-card">
@@ -898,17 +949,26 @@ API 密钥栏：粘贴刚才复制的密钥。
 - **报 `403` 但没有 `🔮` 图标**：说明是**上游渠道号池的密钥没钱了**（不是你的账户没钱！） → 直接换一个渠道前缀先用，等站长后台补货处理就好。
 :::
 
+:::warning
+### 🛡️ Gemini 报错必看：关于“甲”（安全审查）与 400 敏感词误判
+
+- **4 系多次加甲，如今审查已严于 Claude**：老玩家印象里 Gemini 曾是“御三家”中甲最薄的，但自从 4 系上线并经历官方多轮收紧后，如今的整体安全审查其实已经比 Claude 更严，不再是以前百无禁忌的状态了。
+- **认准 `VT` 与 `AIS` 两条主流路线，`AIS` 更容易误判**：市面上的渠道前缀虽多，主流路线大多源自谷歌商业云 **Vertex（VT）** 或开发者平台 **AI Studio（AIS）**。其中 AIS 面向全球免费与个人开发者，自带一道极为严苛的前置词库审查，经常把毫不相干的日常词误判为敏感词直接拦下；相比之下，VT 路线的尺度会温和不少。典型报错原文为：
+  `400：你提交的提示词(Prompt) 被 Google AI Studio 内容安全系统判定为“含有敏感词汇”，触发了其《生成式AI违禁使用政策》。`
+- **未必和 🚗 有关，不改内容原地重 roll 无效**：撞上这类报错有时和是否涉及 🚗 完全无关，纯粹是上下文里某个普通字眼踩中了词库。因为请求在送达模型前就已经被直接退回，**一字不改地原地重 roll 只会无限复读报错**——必须修改或分段删减刚发送的内容来揪出触发词，或者临时切去 VT 路线的渠道绕开。
+:::
+
 <div class="error-code-grid">
   <article class="error-code-card error-code-4xx">
     <div class="error-code-head">
       <div class="error-code-title">
         <span class="error-code-num">400</span>
-        <h4>请求格式或参数错误</h4>
+        <h4>参数格式错误 / 敏感词安全拦截</h4>
       </div>
       <span class="error-code-side">请求侧</span>
     </div>
-    <div class="error-code-box"><span class="error-tag-cause">原因</span>客户端传了渠道不支持的参数、请求体格式损坏，或模型名与接口协议不匹配。</div>
-    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>核对完整模型 ID（含方括号前缀），检查 Base URL，关闭客户端中不兼容的高级/实验参数。</div>
+    <div class="error-code-box"><span class="error-tag-cause">原因</span>① 客户端传了渠道不支持的参数、请求格式有误或协议不匹配；② 触发上游前置词库拦截（最常见于 Gemini 的 AIS 路线提示“含有敏感词汇”，哪怕正常剧情也可能因个别普通词误触发）。</div>
+    <div class="error-code-box error-code-box-fix"><span class="error-tag-fix">解决</span>参数问题请核对带方括号的完整模型名并关闭不兼容开关；<strong>若是敏感词拦截，原地重 roll 无效，需修改或分段删减输入内容排查触发词</strong>，或换用 VT 路线渠道。</div>
   </article>
 
   <article class="error-code-card error-code-4xx">
