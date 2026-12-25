@@ -453,7 +453,7 @@ API 密钥栏：粘贴刚才复制的密钥。
 
 ### 💎 Gemini 系列（日常主力推荐）
 
-理解均衡、上下文超长，从按次新手主推、多模态读图性价比款、Ultra 高阶双选到官方正向与低价备胎分层清晰。
+理解均衡、世界观还原强，从按次新手主推、多模态读图款、Ultra 双计费路线到官方云直连分层清晰。
 
 <div class="channel-grid">
   <article class="channel-card">
@@ -468,8 +468,8 @@ API 密钥栏：粘贴刚才复制的密钥。
       </div>
     </div>
     <h4>Google Gemini Enterprise · 新手主推</h4>
-    <div class="channel-models">gemini-2.5-pro / 3.1-pro / 3.8-flash / gemini-4 系列（含 -search 联网版）</div>
-    <p>Gemini 目前的新手主力渠道，相对稳定、型号覆盖全（含 <code>-search</code> 联网版），智商与单次价格均衡。RP 剧情逻辑稳、人设记忆扎实；走商业企业体系所以<strong>甲比 AI Studio（AIS）温和一些，但 4 系整体仍有官方常规安全甲</strong>。</p>
+    <div class="channel-models">gemini-2.5-pro / 3.1-pro-preview / 3.8-flash（含 -search 联网版）</div>
+    <p>面向企业组织套件的按次主力渠道，目前覆盖 2.5 与 3 系经典型号（含 <code>-search</code> 联网版）。在按次线里稳定性省心，逻辑与单次价格均衡，很适合新手开箱即用或挂长世界书按次刷楼。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>不支持多模态（读图）；纯跑 RP 剧情建议选不带 <code>-search</code> 的型号，避免实时联网搜索导致出戏。</p>
   </article>
 
@@ -486,8 +486,8 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>Google Playground · 性价比与读图主推</h4>
     <div class="channel-models">gemini-3.8-flash / gemini-4-argon, carbon, hydrogen, neon（含 -search 联网版）</div>
-    <p>谷歌官方 Playground 按次渠道，属于性价比主推，支持多模态（读图）及可选 <code>-search</code> 联网。RP 行文自然灵动、接梗积极，<strong>甲属谷歌官方常规中等水准</strong>（偶遇敏感词拦截需微调输入措辞，原地重刷无效）。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>同在 <code>[pla]</code> 下不同型号单次定价有高低档位之分（<code>3.8-flash</code> 与 <code>4-hydrogen</code> 最实惠，<code>4-argon</code>、<code>4-neon</code>、<code>4-carbon</code> 相对更高）；选用前建议在模型广场看一眼实时单价。</p>
+    <p>谷歌官方 Playground 按次渠道，站内 4 系按次性价比与多模态（读图）头号主力。叙事节奏稳、对厚卡面设定遵守度高，适合需要发图互动或单次生成长回复的酒馆与小手机场景。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>同在 <code>[pla]</code> 下不同型号单次定价分高低档位（<code>3.8-flash</code> 与 <code>4-hydrogen</code> 最实惠，<code>4-argon</code>、<code>4-neon</code>、<code>4-carbon</code> 相对更高）；选用前建议在模型广场看一眼实时单价。</p>
   </article>
 
   <article class="channel-card">
@@ -503,8 +503,8 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>Google Ultra 高阶订阅 · 按量与按次双选</h4>
     <div class="channel-models">[ultra]gemini-4-carbon, neon, hydrogen / [ultra次]gemini-4-carbon, neon</div>
-    <p>源自谷歌高阶 Ultra 订阅体系，提供两种计费：<code>[ultra]</code> 为按量计费（短聊精算划算），<code>[ultra次]</code> 为按次一口价且支持读图（跑酒馆厚世界书长回复省心不盯字数）。4 系旗舰智商在线、推剧情干脆利落；<strong>甲属谷歌官方中等偏严水准</strong>——比反重力的动态外审温和，也比 AIS 少一些无脑词库误杀，高张力剧情建议搭配成熟酒馆预设。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong><code>[ultra次]gemini-4-carbon</code> 底层偏向低延迟快响应直出，<code>4-neon</code> 带适度思考链；订阅池高峰偶有排队，遇限流可切 <code>[pla]</code> 或 <code>[enterprise]</code> 接力。</p>
+    <p>源自谷歌高阶 Ultra 订阅体系，提供两种计费：<code>[ultra]</code> 按量适合日常短聊精算；<code>[ultra次]</code> 按次一口价且支持读图，跑酒馆厚世界书与大段描写不用心疼字数。其中 <code>[ultra次]4-carbon</code> 偏向低延迟直出（首字响应干脆，不额外憋冗长思考链），<code>4-neon</code> 则保留适度推理，兼顾速度与剧情连贯感。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>订阅池高峰偶有排队限流，遇波动可随时切 <code>[pla]</code> 或 <code>[enterprise]</code> 接力。</p>
   </article>
 
   <article class="channel-card">
@@ -520,7 +520,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>Antigravity 高质量按量 · 高缓正价与无缓特价</h4>
     <div class="channel-models">gemini-4-carbon / gemini-4-neon / gemini-4-hydrogen</div>
-    <p>Antigravity 高质量按量路线，满血推理脑子极好、RP 逻辑与文笔质感出众；但<strong>甲在 Gemini 全系里最厚（带有动态外部审查机制）</strong>，高冲突或擦边内容较易触发截断/空回，更适合清水剧情向或搭配针对性防截断预设。现分两档：<code>[anti量]</code> 基础单价偏高但带高命中缓存折扣；<code>[anti特价]</code> 基础单价更低但上游无缓存（全程按输入计费）。</p>
+    <p>酒馆圈讨论度很高的反重力（Antigravity）按量路线，长线逻辑推理与世界观还原力强，分高命中缓存折扣的 <code>[anti量]</code> 与低基础单价无缓存的 <code>[anti特价]</code> 两档。体感上自带较严的动态外部审查（甲偏厚），且若酒馆思维链/流式开关未对齐或撞上敏感内容，较易出现前端空等或截断，适合正剧剧情向或搭配精简适配预设。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>大致以 <strong>20K~25K 上下文</strong>为选型参考分界——短上下文闲聊/新开档通常 <code>[anti特价]</code> 更省，中长上下文连续对话往往 <code>[anti量]</code> 靠缓存更划算（受前端拼接、思考长度与聊天间隔影响，<strong>最终花费以实际调用记录为准</strong>）。</p>
   </article>
 
@@ -528,7 +528,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     <div class="channel-card-top">
       <div class="channel-tag-group">
         <span class="channel-tag">[官V]</span>
-        <span class="channel-badge">VT 温和甲</span>
+        <span class="channel-badge">企业云正向</span>
       </div>
       <div class="channel-meta">
         <span class="channel-billing">按量计费</span>
@@ -537,8 +537,8 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>Vertex AI 官方正向</h4>
     <div class="channel-models">gemini-3.1-pro-preview / 3.7~3.8-flash / helium / gemini-4-argon, carbon, hydrogen, neon</div>
-    <p>Google Cloud Vertex AI 商业云官方正向，原汁原味无降智，RP 细节铺陈与长文稳定性上限极高；<strong>商业云 VT 路线的甲在 Gemini 官方源里最温和</strong>（极少出现 AIS 的日常敏感词误判），非常适合在 AIS 撞 400 时切过来过剧情。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>按量价格偏贵且高峰偶有限流波动；若遇抽风可随时切回 <code>[enterprise]</code> 或 <code>[pla]</code>。</p>
+    <p>Google Cloud Vertex AI 企业云官方正向渠道，企业级隐私保护，长上下文叙事沉稳扎实；同时商业云审查策略比个人开发者端温和不少，极少出现日常词莫名误拦，非常适合在 AIS 线撞 400 时切过来过剧情。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>按量价格偏贵且高峰偶有配额限流波动；若遇抽风可随时切回 <code>[enterprise]</code> 或 <code>[pla]</code>。</p>
   </article>
 
   <article class="channel-card">
@@ -553,7 +553,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>AI Studio 官方正向</h4>
     <div class="channel-models">gemini-3.1-pro-preview / 3.7~3.8-flash / helium / gemini-4-carbon, neon, hydrogen / gemma-4-31b-it</div>
-    <p>Google AI Studio 官方正向渠道，和 Vertex（<code>[官V]</code>）同属第一梯队满血原版源，RP 智商与输出质感极佳；但<strong>自带 AIS 严苛前置词库甲，较易把普通字眼误判为 400 敏感词</strong>（撞上时原地重 roll 无效，需删改排查触发词或切 <code>[官V]</code>）。</p>
+    <p>Google AI Studio 官方正向渠道，响应干脆，与 Vertex（<code>[官V]</code>）同属官方直连第一梯队；主要特点是带有 AIS 面向个人开发者的前置敏感词库，偶尔会把普通日常词误判报 400（撞上时原地重 roll 无效，需微调措辞或切 <code>[官V]</code> / <code>[pla]</code>）。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>官方配额吃紧、稳定性一般、容易断货，且价格随市场行情波动较大。</p>
   </article>
 
@@ -570,8 +570,8 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>AI Studio 逆向实惠按量</h4>
     <div class="channel-models">gemini-3.1-pro-preview / 3.8-flash / gemini-4-argon, carbon, hydrogen, neon</div>
-    <p>AI Studio 逆向按量渠道（兼容 Gemini 与 OpenAI 接口），相比正向单价亲民很多，日常 RP 性价比突出；<strong>因底层同属 AIS 路线，同样带有 AIS 前置敏感词甲</strong>。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>逆向号池高峰期稳定性偶有波动，遇到报错时可随时切去 <code>[enterprise]</code> 或 <code>[pla]</code> 兜底。</p>
+    <p>AI Studio 逆向按量渠道（兼容 Gemini 与 OpenAI 双接口），费率比官方正向亲民很多，是想用按量跑 Gemini 4 系的高性价比之选。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>同属 AIS 底座因此同样有前置敏感词拦截特性，且逆向池高峰期偶有波动，报错时可切 <code>[pla]</code> 或 <code>[enterprise]</code> 兜底。</p>
   </article>
 
   <article class="channel-card">
@@ -586,8 +586,8 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>官方网页端逆向</h4>
     <div class="channel-models">gemini-3.1-pro / gemini-3.6~3.8-flash / gemini-4-argon</div>
-    <p>Gemini 官方网页端逆向按次渠道，单次价格便宜，适合低成本清水日常随聊；<strong>受网页端环境封装与较厚的网页安全甲限制，RP 深度与破甲自由度一般</strong>。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>跑复杂厚世界书或高张力剧情建议换高阶渠道。</p>
+    <p>Gemini 官方网页端逆向按次渠道，单次价格便宜，适合低成本日常随聊。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>受网页端对话环境限制，超长世界书与复杂设定驾驭力一般，重度跑团建议换高阶渠道。</p>
   </article>
 
   <article class="channel-card">
@@ -602,21 +602,21 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>Vertex 快速模式 · 超低价备胎</h4>
     <div class="channel-models">gemini-3.1-pro-preview / gemini-3.5~3.8-flash / gemini-4-neon</div>
-    <p>走谷歌 Vertex 快速模式（Express）原生接口的按次白菜价渠道，调通时不降智且享 VT 较温和的审查尺度，适合低成本尝鲜。</p>
+    <p>走谷歌 Vertex 快速模式（Express）原生接口的按次白菜价渠道，适合低成本试卡尝鲜。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>这个渠道非常不稳定，能不能用全看运气！能用的时候很香，报错时直接切回主力线路即可，千万别当唯一主力。</p>
   </article>
 </div>
 
 ### 🎭 Claude 系列（细腻文笔与情绪张力）
 
-文字质感细腻、人物潜台词与情绪拉扯拿手，涵盖日常主力 MAXCC、A 社纯血官转、贵妇文笔 AWS / 企业直连与各档平价路线。
+心理描写细腻、人物潜台词与情感拉扯拿手，涵盖酒馆主流甜点 MAXCC、A 社官方直转、AWS 企业云托管、强状态栏规则款与高性价比陪伴路线。
 
 <div class="channel-grid">
   <article class="channel-card">
     <div class="channel-card-top">
       <div class="channel-tag-group">
         <span class="channel-tag">[MAXCC] / [MAXCC特价]</span>
-        <span class="channel-badge">综合主力首选</span>
+        <span class="channel-badge">酒馆主力首选</span>
       </div>
       <div class="channel-meta">
         <span class="channel-billing">按量计费</span>
@@ -625,42 +625,42 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>CC 路线主力旗舰 &amp; 特价实惠双档</h4>
     <div class="channel-models">claude-fable-5~5-2 / opus-4-6~5-6 / sonnet-4-6~5-6（[MAXCC] 含 4-6-thinking）</div>
-    <p>目前站内 Claude <strong>酒馆 RP 与日常长跑的绝对主力</strong>，分两档按需选择：<code>[MAXCC]</code> 为大号池综合旗舰，智商、人设贴合度、细腻拉扯感与号池容量最均衡，<strong>甲薄厚适中偏友好（主流酒馆预设基本都能丝滑破甲，极少无故说教）</strong>；<code>[MAXCC特价]</code> 同走 CC 路线但按量费率明显更低，适合精打细算尝鲜。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong><code>[MAXCC特价]</code> 号池更小、高峰稳定性稍逊，且<strong>部分特价号源自带防封系统提示词（相当于多穿了一层薄内甲）</strong>，极少数敏感剧情可能略微拘谨或影响文风，追求纯净发挥优先选 <code>[MAXCC]</code>。</p>
+    <p>源自 Claude Code 高配订阅生态，酒馆圈公认的“主力甜点渠道”——吞吐响应快、主动推剧情能力强，细节刻画与情绪张力都很在线，性价比也远优于直接啃官转。站内分两档：<code>[MAXCC]</code> 大号池容量足、发挥最稳；<code>[MAXCC特价]</code> 同走 CC 路线但按量费率明显更低，适合精打细算跑长线。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong><code>[MAXCC特价]</code> 号池较小、高峰稳定性稍逊，且部分上游账号带防封系统提示词，偶发对文风有轻微影响，介意请优先选 <code>[MAXCC]</code>。</p>
   </article>
 
   <article class="channel-card">
     <div class="channel-card-top">
       <div class="channel-tag-group">
         <span class="channel-tag">[A社官转]</span>
-        <span class="channel-badge">纯血官转</span>
+        <span class="channel-badge">本家官转</span>
       </div>
       <div class="channel-meta">
         <span class="channel-billing">按量计费</span>
         <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
       </div>
     </div>
-    <h4>Anthropic 本家官方直转 · 纯血天花板备胎</h4>
+    <h4>Anthropic 本家官方直转 · 高阶顶配备胎</h4>
     <div class="channel-models">claude-fable-5, 5-2 / claude-opus-5, 5-5, 5-6 / claude-sonnet-5-6</div>
-    <p>直通 <strong>Anthropic 本家官方第一方 API</strong>（兼容 Anthropic / OpenAI 双接口、支持原生 1M 上下文与缓存折扣），零附加系统提示词、零掺水。<strong>RP 表现力属教科书级原版天花板，人物微表情、潜台词张力与长线伏笔极稳；甲为 A 社原厂标准甲</strong>——没有第三方防封脏词加甲，配合常规酒馆预设好推不僵硬（仅对极端红线词有原厂拦截）。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>本家官转成本极高（站内克系最贵档），且受 A 社风控配额限制随时可能拉闸断供；推荐与 <code>[or]</code> 一样作为追求极致纯净文笔的高阶备胎/品鉴线，日常主力长跑请以 <code>[MAXCC]</code> 为主。</p>
+    <p>通过 <strong>Anthropic 官方标准 API</strong> 直接转发（兼容 Anthropic / OpenAI 双接口、支持原生 1M 上下文与缓存折扣），无任何工具端附加提示词。语境领悟力、人物潜台词微操与超长线记忆最稳，适合考究党品鉴；因直连官方标准接口，原生安全风控也较严格，敏感剧情需配合酒馆成熟破甲预设引导。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>官方标准 API 成本极高（站内克系最贵档），且受上游风控配额限制随时可能断供；推荐与 <code>[or]</code> 一样作为高阶备胎渠道，日常主力长跑请以 <code>[MAXCC]</code> 为主。</p>
   </article>
 
   <article class="channel-card">
     <div class="channel-card-top">
       <div class="channel-tag-group">
         <span class="channel-tag">[企业直连] / [aws]</span>
-        <span class="channel-badge">T0 文笔 · 空回补偿</span>
+        <span class="channel-badge">细腻文学风 · 空回补偿</span>
       </div>
       <div class="channel-meta">
         <span class="channel-billing">按量计费</span>
         <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
       </div>
     </div>
-    <h4>AWS Bedrock 企业直连 &amp; 官云正向 · 贵妇级 T0 文笔</h4>
+    <h4>AWS Bedrock 企业直连 &amp; 官云托管 · 贵妇级文笔</h4>
     <div class="channel-models">claude-fable-5~5-2 / claude-opus-4-6~5-6 / claude-sonnet-4-6~5-6</div>
-    <p>两条均走亚马逊 <strong>AWS Bedrock 官方商业云正向路线</strong>（<code>[企业直连]</code> 走高配企业云通道、支持原生 1M 上下文；<code>[aws]</code> 核心 Opus / Fable 型号已开启控制台自助空回补偿），兼容双接口与缓存折扣，零附加系统提示词。<strong>RP 圈公认的“贵妇级 T0 文笔”，辞藻华丽细腻、氛围渲染拉满；且商业云策略下甲相当温和丝滑</strong>，搭配酒馆预填充预设破甲极顺、罕有出戏说教。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>价格同属高阶昂贵梯队，且 AWS 上游货源长期偏紧、容易断货波动，<strong>不作为唯一日常口粮推荐</strong>——有货且预算充裕时跑关键重头戏极香，平时请备好 <code>[MAXCC]</code>。</p>
+    <p>两条均走亚马逊 <strong>AWS Bedrock 官方云托管路线</strong>（<code>[企业直连]</code> 走高配企业云通道、支持原生 1M 上下文；<code>[aws]</code> 核心 Opus / Fable 型号已开启控制台自助空回补偿），兼容双接口与缓存折扣。在酒馆圈以细腻华丽的“贵妇级文学质感”与扎实氛围烘托著称；同样遵循大厂商业云合规策略，大尺度剧情建议搭配预填充（Prefill）预设使用。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>价格同属高阶昂贵梯队，且站内 AWS 上游货源长期偏紧、容易断货波动，<strong>不作为唯一日常口粮推荐</strong>——有货且预算充裕时跑关键重头戏极香，平时请备好 <code>[MAXCC]</code>。</p>
   </article>
 
   <article class="channel-card">
@@ -675,23 +675,24 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>实惠按次 AWS 逆向</h4>
     <div class="channel-models">claude-opus-4-6 / 4-7 / 4-8 / 5</div>
-    <p>AWS 路线的逆向按次一口价渠道，保留了 AWS 端 Opus 细腻自然的 RP 文笔底子与<strong>相对温和好推的甲</strong>，跑酒馆厚世界书、刷长篇回复不用盯着字数心疼钱。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>逆向号池在高峰期偶有响应波动或轻度截断，遇报错重刷一次或切 <code>[MAXCC]</code> 即可。</p>
+    <p>AWS 路线的逆向按次一口价渠道，花小钱就能用上 Claude Opus 的细腻文风，跑厚世界书或让模型单次写长篇回复也不用盯着字数心疼额度（按次发图也不额外按图片 Token 加价）。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>逆向池高峰期偶有响应波动，遇报错重刷一次或切回按量主力即可。</p>
   </article>
 
   <article class="channel-card">
     <div class="channel-card-top">
       <div class="channel-tag-group">
         <span class="channel-tag">[cursor]</span>
+        <span class="channel-badge">强规则 · 稳状态栏</span>
       </div>
       <div class="channel-meta">
         <span class="channel-billing">按量计费</span>
         <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
       </div>
     </div>
-    <h4>平价聪明款</h4>
+    <h4>平价聪明款 · 复杂设定与状态栏好手</h4>
     <div class="channel-models">claude-opus-5, 5-5 / claude-sonnet-5, 5-5</div>
-    <p>平价克劳德档位里脑子最灵光的一档，人设维持与剧情逻辑明显强于入门 <code>[kiro]</code>；<strong>甲不算厚、常规破甲能过，只是底层略带一丝编程工具端的冷静理性底色</strong>，酒馆里用成熟文风预设压一下表现很不错。</p>
+    <p>衍生自 AI 编程编辑器 Cursor，在平价克劳德档里逻辑最灵光——<strong>最大特点是对复杂世界书规则、硬性排版格式与酒馆「状态栏 / 数值面板」的服从度极高，不容易漏写状态栏或崩设定</strong>；只是纯抒情恋爱戏偶尔略带一丝冷静理性的克制感，搭配偏感性的文风预设即可很好中和。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>稳定性比高阶渠道稍差，且上下文上限约 20 万，超长聊天记得及时总结或开新档。</p>
   </article>
 
@@ -699,7 +700,7 @@ API 密钥栏：粘贴刚才复制的密钥。
     <div class="channel-card-top">
       <div class="channel-tag-group">
         <span class="channel-tag">[薄甲逆] / [薄逆量]</span>
-        <span class="channel-badge">宽松薄甲</span>
+        <span class="channel-badge">审查较宽松</span>
       </div>
       <div class="channel-meta">
         <span class="channel-billing">按次 / 按量</span>
@@ -708,8 +709,8 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>薄甲逆向 · 按次与按量两版</h4>
     <div class="channel-models">claude-opus-4-5~5-5 / claude-sonnet-4-5~5-5（含 -thinking）</div>
-    <p>主打<strong>审查限制宽松、甲薄好推</strong>（对激烈冲突或高张力剧情容忍度高），同一号源分 <code>[薄甲逆]</code>（按次计费，写长文省心）与 <code>[薄逆量]</code>（按量计费，短聊划算）两版。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>近期整体智商与文笔灵气不如从前，偶有模板化降智感，仅建议特定薄甲需求备选；主力剧情优先选 <code>[MAXCC]</code> 或 <code>[MAXCC特价]</code>。</p>
+    <p>主打安全审查相对宽松的逆向源，对激烈冲突或张力剧情容忍度较高，同一号源提供 <code>[薄甲逆]</code>（按次计费，写长文省心）与 <code>[薄逆量]</code>（按量计费，短聊划算）两种选择。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>近期整体灵气与发挥不如从前，仅作特定需求备选；日常核心剧情优先选 <code>[MAXCC]</code> 或 <code>[MAXCC特价]</code>。</p>
   </article>
 
   <article class="channel-card">
@@ -723,10 +724,10 @@ API 密钥栏：粘贴刚才复制的密钥。
         <span class="channel-stars" aria-label="推荐度3星">★★★☆☆</span>
       </div>
     </div>
-    <h4>平价入门款 &amp; 企业高稳升级版</h4>
+    <h4>平价日常陪伴款 &amp; 企业席位升级版</h4>
     <div class="channel-models">claude-fable-5, 5-1 / opus-4-6~5-5 / sonnet-4-6~5-5</div>
-    <p>Kiro 路线现提供两档号源：<code>[kiro]</code> 为个人号池，属全站 Claude 按量地板价，适合低预算日常随聊；<code>[企业kiro]</code> 采用正规企业订阅席位，费率略高一点，但<strong>号池纯净度、高峰不断流稳定性与长输出表现明显优于个人日抛池</strong>。底层同调 AWS 上的 Claude，<strong>甲不算厚、日常轻度破甲不难</strong>，但因工具链封装，文学细腻度偏朴实。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>复杂伏笔与多角色长线剧情追踪弱于 <code>[cursor]</code> 及 <code>[MAXCC]</code>，更适合日常甜饼、小手机轻互动或省钱刷楼；跑重度长篇建议往上加一档。</p>
+    <p>衍生自 AWS 旗下 Kiro 客户端生态，最大的招牌就是便宜省钱，很适合小手机高频聊天、日常轻度陪伴或低成本挂机刷楼。现分两档：<code>[kiro]</code>（个人池）是全站克系按量地板价；<code>[企业kiro]</code> 采用企业订阅席位，费率略高一点，重点改善了个人池高峰期易卡顿断连的短板，长回复输出更稳。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>长篇文笔细节与多角色复杂伏笔追踪弱于 <code>[MAXCC]</code> 和 <code>[cursor]</code>，跑重度长线剧情建议往上加一档。</p>
   </article>
 </div>
 
