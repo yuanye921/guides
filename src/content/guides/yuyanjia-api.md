@@ -527,18 +527,18 @@ API 密钥栏：粘贴刚才复制的密钥。
   <article class="channel-card">
     <div class="channel-card-top">
       <div class="channel-tag-group">
-        <span class="channel-tag">[官V]</span>
+        <span class="channel-tag">[官V] / [官V次]</span>
         <span class="channel-badge">企业云正向</span>
       </div>
       <div class="channel-meta">
-        <span class="channel-billing">按量计费</span>
+        <span class="channel-billing">按量 / 按次</span>
         <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
       </div>
     </div>
-    <h4>Vertex AI 官方正向</h4>
-    <div class="channel-models">gemini-3.1-pro-preview / 3.7~3.8-flash / helium / gemini-4-argon, carbon, hydrogen, neon</div>
-    <p>Google Cloud Vertex AI 企业云官方正向渠道，企业级隐私保护，长上下文叙事沉稳扎实；同时商业云审查策略比个人开发者端温和不少，极少出现日常词莫名误拦，非常适合在 AIS 线撞 400 时切过来过剧情。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>按量价格偏贵且高峰偶有配额限流波动；若遇抽风可随时切回 <code>[enterprise]</code> 或 <code>[pla]</code>。</p>
+    <h4>Vertex AI 官方正向 · 按量与阶梯按次双选</h4>
+    <div class="channel-models">[官V]3.1-pro / 3.7~3.8-flash / helium / 4-argon, carbon, hydrogen, neon ｜ [官V次]3.1-pro / 3.8-flash / 4-argon, carbon, neon</div>
+    <p>Google Cloud Vertex AI 企业云官方正向路线，无附加提示词且原生支持多模态读图；商业云审查策略比个人开发者端（AIS）温和许多，极少出现日常词莫名误拦，长线叙事沉稳扎实，非常适合在 AIS 线撞 400 时切过来过剧情。其中 <code>[官V]</code> 为真 VT 号池按量计费；<code>[官V次]</code> 为站长个人赠金按输入/输出长度分档的阶梯按次（含稀缺正向按次 <code>4a</code>），小手机与轻度短聊走第一档非常划算。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong><code>[官V]</code> 按量单价偏高；<code>[官V次]</code> 受单号月度赠金配额与权重限制，白天（北美夜间）较顺畅，晚高峰容易触发 429 限流——遇波动可随时切 <code>[官V]</code>、<code>[pla]</code> 或 <code>[enterprise]</code> 接力。</p>
   </article>
 
   <article class="channel-card">
@@ -602,8 +602,8 @@ API 密钥栏：粘贴刚才复制的密钥。
     </div>
     <h4>Vertex 快速模式 · 超低价备胎</h4>
     <div class="channel-models">gemini-3.1-pro-preview / gemini-3~3.8-flash / gemini-4-argon, carbon, hydrogen, neon</div>
-    <p>走谷歌 Vertex 快速模式（Express）原生接口的按次白菜价渠道，适合低成本试卡尝鲜。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>这个渠道非常不稳定，能不能用全看运气！能用的时候很香，报错时直接切回主力线路即可，千万别当唯一主力。</p>
+    <p>走谷歌 Vertex 快速模式（Express）正向原生接口的按次白菜价渠道，风味纯正、单次价格极低，适合低成本试卡尝鲜。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>受谷歌快速模式接口自身限流机制影响（非号池故障），常年极易触发 429，属于“刷出来就是血赚”的看运气备胎；报错时直接切回主力线路即可，切勿当唯一主力。</p>
   </article>
 </div>
 
