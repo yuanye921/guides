@@ -493,6 +493,23 @@ API 密钥栏：粘贴刚才复制的密钥。
   <article class="channel-card">
     <div class="channel-card-top">
       <div class="channel-tag-group">
+        <span class="channel-tag">[狸猫特调] / [驴肉火烧]</span>
+        <span class="channel-badge">同价文风特调</span>
+      </div>
+      <div class="channel-meta">
+        <span class="channel-billing">按次计费</span>
+        <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
+      </div>
+    </div>
+    <h4>站长同价特调玩具 · 浓烈戏剧风 &amp; 仿 0325 活人白描</h4>
+    <div class="channel-models">[狸猫特调]gemini-4-hydrogen / [驴肉火烧]gemini-4-hydrogen</div>
+    <p>均基于站内 <code>[pla]</code> 渠道 <code>4h</code> 底座（支持多模态读图，按次 <code>0.04 / 次</code> 与原版同价不加钱），通过网关内置文风提示词调出一浓一淡两种口味：<code>[狸猫特调]</code>（浓烈戏剧向）像高对比度的电影近景特写，压制常见网文套话，五感渲染密、情绪暗涌与肢体拉扯更外放饱满，适合喜欢强张力、重戏剧冲突的小伙伴；<code>[驴肉火烧]</code>（平实活人向）冲着老玩家怀念的 <code>2.5p-0325</code>“活人感”去调，重点压掉满屏破折号 <code>——</code>、硬凹金句、旁白邀功句及每轮结尾二选一提问套路，走干净克制的现代白描，抓真实生活小细节与活人说话卡壳、嘴笨找补感，适合看腻 AI 文艺小作文腔、喜欢真人对话呼吸感的小伙伴。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong>纯靠内置文风调口味、无任何神秘黑科技，<code>4h</code> 本身属 Flash 级轻量模型，逻辑与智商上限摆在那儿，请勿拿去和正统 <code>4A</code> 或当年真 <code>0325</code> 本体硬比上限；因 <code>4h</code> 注意力有限，推荐搭配轻量/精简预设食用，重度大预设玩家建议继续用无内置词的原版 <code>[pla]gemini-4-hydrogen</code>，避免注意力打架。</p>
+  </article>
+
+  <article class="channel-card">
+    <div class="channel-card-top">
+      <div class="channel-tag-group">
         <span class="channel-tag">[ultra] / [ultra次]</span>
         <span class="channel-badge">按量 &amp; 按次双选</span>
       </div>
@@ -544,17 +561,18 @@ API 密钥栏：粘贴刚才复制的密钥。
   <article class="channel-card">
     <div class="channel-card-top">
       <div class="channel-tag-group">
-        <span class="channel-tag">[官A]</span>
+        <span class="channel-tag">[官A] / [官A次]</span>
+        <span class="channel-badge">AIS 官方直连</span>
       </div>
       <div class="channel-meta">
-        <span class="channel-billing">按量计费</span>
+        <span class="channel-billing">按量 / 按次</span>
         <span class="channel-stars" aria-label="推荐度4星">★★★★☆</span>
       </div>
     </div>
-    <h4>AI Studio 官方正向</h4>
-    <div class="channel-models">gemini-3.1-pro-preview / 3.7~3.8-flash / helium / gemini-4-carbon, neon, hydrogen / gemma-4-31b-it</div>
-    <p>Google AI Studio 官方正向渠道，响应干脆，与 Vertex（<code>[官V]</code>）同属官方直连第一梯队；主要特点是带有 AIS 面向个人开发者的前置敏感词库，偶尔会把普通日常词误判报 400（撞上时原地重 roll 无效，需微调措辞或切 <code>[官V]</code> / <code>[pla]</code>）。</p>
-    <p class="channel-caveat"><strong>⚠️ 注意：</strong>官方配额吃紧、稳定性一般、容易断货，且价格随市场行情波动较大。</p>
+    <h4>AI Studio 官方正向 · 按量与阶梯按次双选</h4>
+    <div class="channel-models">[官A]3.1-pro / 3.7~3.8-flash / helium / 4-carbon, neon, hydrogen / gemma-4-31b ｜ [官A次]3.1-pro / 3.8-flash / 4-carbon, neon</div>
+    <p>Google AI Studio 官方正向路线，响应干脆、原生支持多模态读图，与 Vertex（<code>[官V]</code>）同属官方直连第一梯队；主要特点是带有 AIS 面向个人开发者的前置敏感词库，偶尔会把普通日常词误判报 400（撞上时原地重 roll 无效，需微调措辞或切 <code>[官V]</code> / <code>[pla]</code>）。其中 <code>[官A]</code> 为高配 T3 号池按量计费；<code>[官A次]</code> 为站长个人赠金按输入/输出长度分档的阶梯按次（与 <code>[官V次]</code> 同价），小手机与轻度短聊走起步档同样很划算。</p>
+    <p class="channel-caveat"><strong>⚠️ 注意：</strong><code>[官A]</code> 官方配额吃紧、价格随市场行情波动；<code>[官A次]</code> 受单号月度赠金配额与权重限制，白天（北美夜间）较顺畅，晚高峰易触发 429 限流——遇波动可随时切 <code>[pla]</code> 或 <code>[enterprise]</code> 接力。</p>
   </article>
 
   <article class="channel-card">
