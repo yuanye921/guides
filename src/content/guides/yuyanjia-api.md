@@ -593,7 +593,7 @@ API 密钥栏：粘贴刚才复制的密钥。
   <article class="channel-card">
     <div class="channel-card-top">
       <div class="channel-tag-group">
-        <span class="channel-tag">[ver次]</span>
+        <span class="channel-tag">[vt快速]</span>
       </div>
       <div class="channel-meta">
         <span class="channel-billing">按次计费</span>
@@ -601,7 +601,7 @@ API 密钥栏：粘贴刚才复制的密钥。
       </div>
     </div>
     <h4>Vertex 快速模式 · 超低价备胎</h4>
-    <div class="channel-models">gemini-3.1-pro-preview / gemini-3.5~3.8-flash / gemini-4-neon</div>
+    <div class="channel-models">gemini-3.1-pro-preview / gemini-3~3.8-flash / gemini-4-argon, carbon, hydrogen, neon</div>
     <p>走谷歌 Vertex 快速模式（Express）原生接口的按次白菜价渠道，适合低成本试卡尝鲜。</p>
     <p class="channel-caveat"><strong>⚠️ 注意：</strong>这个渠道非常不稳定，能不能用全看运气！能用的时候很香，报错时直接切回主力线路即可，千万别当唯一主力。</p>
   </article>
